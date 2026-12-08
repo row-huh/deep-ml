@@ -1,4 +1,3 @@
-
 import numpy as np
 
 def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|float]:
@@ -7,14 +6,9 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
 
     a1 = len(a)
     a2 = len(a[0])
+    b1 = len(b)
 
-
-    if a2 == len(b):
-        result = np.dot(a,b)
-        return result
-    else:
+    if a2 != b1:
         return -1
 
-
-
-
+    return list(np.dot(a, b))
